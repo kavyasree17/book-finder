@@ -7,7 +7,7 @@ A professional and modern web application built with **React + Vite** that allow
 ## 🚀 Features
 
 - 🔎 Search books by title with real-time suggestions  
-- 🖼️ Display book cover images in a clean grid view  
+- 🖼️ Display book cover images in a clean grid view (optimized small size)  
 - 📅 Filter results by **publish year**  
 - 🏷️ Show **publisher name** and author details  
 - 📖 Click on a book cover to view it on **Open Library** (free access)  
@@ -20,7 +20,8 @@ A professional and modern web application built with **React + Vite** that allow
 ## 🛠️ Tech Stack
 
 - **React 18 + Vite**  
-- **TailwindCSS** for styling   
+- **TailwindCSS** for styling  
+- **Axios** for API requests  
 - **Open Library API** for book data  
 
 ---
@@ -29,7 +30,7 @@ A professional and modern web application built with **React + Vite** that allow
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/book-finder.git
+git clone https://github.com/kavyasree17/book-finder.git
 
 # Move into project folder
 cd book-finder
@@ -40,5 +41,3 @@ npm install
 # Run development server
 npm run dev
 
-# Run development server
-npm run dev
